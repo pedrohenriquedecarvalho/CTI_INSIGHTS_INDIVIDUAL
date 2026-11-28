@@ -1,7 +1,7 @@
-<script setup>
+﻿<script setup>
 import { ref, computed } from 'vue'
 import { useUploadStore } from '../stores/uploadStore'
-import NavSidebar from '@/components/sidebar.vue'
+import NavSidebar from '@/components/Sidebar.vue'
 
 const store = useUploadStore()
 
