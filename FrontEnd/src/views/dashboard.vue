@@ -1,6 +1,6 @@
 ﻿<script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
-import NavSidebar from '@/components/sidebar.vue'
+import NavSidebar from '@/components/Sidebar.vue'
 import { dashboardService, mensagemDeErro } from '../Service/api'
 
 // Caminho do dado: Python grava no banco -> Spring GET /api/dashboard -> esta tela.
