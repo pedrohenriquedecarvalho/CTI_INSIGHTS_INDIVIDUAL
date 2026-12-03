@@ -396,7 +396,7 @@ function larguraPercentual(valor, maximo) {
             </div>
           </section>
 
-          <!-- Maiores clientes + insights -->
+          <!-- Maiores clientes + insights -->...
           <section class="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-2">
             <article class="min-w-0 rounded-2xl border border-indigo-500/10 bg-[#0e1226] p-4 sm:p-6">
               <h2 class="text-base font-bold text-white sm:text-lg">Maiores clientes</h2>
